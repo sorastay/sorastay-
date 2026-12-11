@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>월령소라스테이 · Wolryeong Sora Stay — 제주 서쪽 바닷가 독채 스테이</title>
+<meta name="description" content="제주 서쪽 월령리, 선인장 군락지 곁의 프라이빗 독채 스테이. A동·B동·전체 빌라. 에어비앤비 슈퍼호스트 4.98.">
+<meta name="theme-color" content="#F7F2E9">
+<meta property="og:title" content="Wolryeong Sora Stay — 월령소라스테이">
+<meta property="og:description" content="A private seaside stay on Jeju's west coast — cactus colony, harbour, and the last sunset of the island.">
+<meta property="og:image" content="images/hero-villa.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232C4034'/%3E%3Ccircle cx='16' cy='13.5' r='5' fill='%23A9834F'/%3E%3Cpath d='M4 21h24M7 25h18' stroke='%23F7F2E9' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="images/hero-villa.jpg" fetchpriority="high">
+<style>
+/* ---------- tokens ---------- */
+:root{
+  --ink:#20241F;
+  --ink-soft:#4E534A;
+  --ink-mute:#7B8077;
+  --ivory:#F7F2E9;
+  --paper:#FCF9F3;
+  --sand:#EAE0CE;
+  --sand-deep:#DCCFB6;
+  --pine:#2C4034;
+  --pine-deep:#22322A;
+  --sea:#2E4C5B;
+  --brass:#A9834F;
+  --line:rgba(32,36,31,.14);
+  --line-light:rgba(247,242,233,.22);
+  --serif:"Bodoni Moda","Hahmlet","Playfair Display",Didot,"Iowan Old Style","Times New Roman","Songti TC","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","PingFang TC","Microsoft YaHei",sans-serif;
+  --pad:clamp(20px,5vw,52px);
+  --sect:clamp(72px,9.5vw,134px);
+  --head-h:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3,h4,p,figure,dl,dd,ul{margin:0}
+ul{list-style:none;padding:0}
+::selection{background:var(--sand-deep);color:var(--ink)}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.serif{font-family:var(--serif);font-weight:400}
+
+/* ---------- header ---------- */
+.head{position:fixed;inset:0 0 auto 0;z-index:60;padding-top:env(safe-area-inset-top);background:rgba(247,242,233,.86);backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px) saturate(1.1);border-bottom:1px solid var(--line);transition:background .3s}
+.head.solid{background:rgba(247,242,233,.96)}
+.head-in{display:flex;align-items:center;flex-wrap:wrap;gap:clamp(14px,3vw,42px);min-height:var(--head-h);padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.mark{width:30px;height:30px;flex:0 0 auto;color:var(--pine)}
+img.mark{object-fit:contain;object-position:center}
+.brand-tx{display:flex;flex-direction:column;line-height:1.15}
+.brand-en{font-family:var(--serif);font-size:15px;letter-spacing:.06em;white-space:nowrap}
+.brand-ko{font-size:10px;letter-spacing:.22em;color:var(--ink-mute);margin-top:3px}
+.nav{display:flex;gap:clamp(16px,2.4vw,32px);margin-left:auto}
+.nav a{position:relative;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);padding:6px 0;white-space:nowrap}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--brass);transition:right .35s ease}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{right:0}
+.head-right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.35)}
+.lang button{padding:5px 9px;border-radius:999px;font-size:10.5px;letter-spacing:.08em;color:var(--ink-soft);line-height:1.3;transition:background .25s,color .25s;white-space:nowrap}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed="true"]{background:var(--pine);color:var(--ivory)}
+.lang .ls{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;border:1px solid transparent;transition:transform .3s,background .3s,color .3s,border-color .3s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-solid{background:var(--ivory);color:var(--ink)}
+.btn-solid:hover{background:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn-pine{background:var(--pine);color:var(--ivory)}
+.btn-pine:hover{background:var(--pine-deep)}
+.btn-line{border-color:var(--line);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-book{padding:10px 18px;font-size:10px;letter-spacing:.14em;border:1px solid var(--line);color:var(--ink)}
+.btn-book:hover{background:var(--pine);color:var(--ivory);border-color:var(--pine)}
+.burger{display:none;width:40px;height:38px;border:1px solid var(--line);border-radius:2px;position:relative}
+.burger span{position:absolute;left:11px;right:11px;height:1px;background:var(--ink);transition:transform .3s,opacity .3s}
+.burger span:nth-child(1){top:15px}
+.burger span:nth-child(2){top:22px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(3.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){transform:translateY(-3.5px) rotate(-45deg)}
+
+/* mobile nav */
+.mnav{position:fixed;inset:calc(var(--head-h) + env(safe-area-inset-top)) 0 0 0;z-index:55;background:var(--ivory);padding:28px var(--pad) 40px;display:flex;flex-direction:column;justify-content:space-between;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s,transform .3s,visibility .3s}
+.mnav.open{opacity:1;visibility:visible;transform:none}
+.mnav nav{display:flex;flex-direction:column;gap:2px}
+.mnav nav a{font-family:var(--serif);font-size:clamp(26px,7vw,34px);padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.mnav nav a span{font-family:var(--sans);font-size:10px;letter-spacing:.2em;color:var(--ink-mute)}
+.mnav-foot{margin-top:32px;font-size:12px;color:var(--ink-soft);line-height:2}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;isolation:isolate;padding-top:calc(var(--head-h) + env(safe-area-inset-top) + 40px)}
+.hero-media{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;animation:heroIn 1.6s ease both}
+.hero-media img.hero-b,.hero-media img.hero-c{position:absolute;inset:0;opacity:0;animation:heroSwap 24s ease-in-out infinite}
+.hero-media img.hero-c{animation-delay:8s}
+@keyframes heroIn{from{transform:scale(1.06)}to{transform:scale(1)}}
+@keyframes heroSwap{0%{opacity:0}4%{opacity:1}29%{opacity:1}33%,100%{opacity:0}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(16,22,20,.55) 0%,rgba(16,22,20,.28) 30%,rgba(16,22,20,.46) 55%,rgba(16,22,20,.72) 78%,rgba(16,22,20,.86) 100%)}
+.hero-in{position:relative;z-index:2;padding-bottom:clamp(26px,4vh,52px)}
+.eyebrow{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.82);text-shadow:0 1px 18px rgba(12,18,16,.45)}
+.eyebrow .dot{display:inline-block;width:5px;height:5px;border:1px solid currentColor;transform:rotate(45deg);margin:0 10px 2px;opacity:.8}
+.hero-title{font-family:var(--serif);font-size:clamp(44px,7.6vw,92px);line-height:.98;letter-spacing:-.005em;margin:18px 0 0;font-weight:400;text-shadow:0 2px 30px rgba(12,18,16,.35)}
+.hero-title .alt{display:block;font-size:clamp(11px,1.35vw,15px);letter-spacing:.32em;text-transform:uppercase;font-family:var(--sans);margin-top:20px;opacity:.82;line-height:1.6}
+.hero-sub{max-width:46ch;margin-top:clamp(18px,2.6vw,28px);font-size:clamp(14px,1.35vw,16.5px);line-height:1.95;color:rgba(255,255,255,.92);text-shadow:0 1px 22px rgba(12,18,16,.5)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(26px,3.4vw,38px)}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(26px,3.4vw,38px)}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:9px 15px;font-size:11px;letter-spacing:.05em;color:#fff;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.09);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.badge .star{color:var(--sand-deep);letter-spacing:0}
+.hero-meta{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.22)}
+.hero-meta .wrap{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,44px);padding-top:18px;padding-bottom:22px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.hero-meta span{display:inline-flex;align-items:center;gap:9px}
+.hero-meta span::before{content:"";width:5px;height:5px;border:1px solid var(--sand-deep);transform:rotate(45deg);flex:0 0 auto}
+.hero-coord{position:absolute;right:clamp(14px,3vw,40px);top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font-size:9.5px;letter-spacing:.38em;color:rgba(255,255,255,.5);z-index:2}
+.scroll-cue{position:absolute;left:50%;bottom:calc(74px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:2;width:1px;height:46px;background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.75));overflow:hidden}
+.scroll-cue::after{content:"";position:absolute;inset:0;background:#fff;animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%{transform:translateY(-100%)}60%,100%{transform:translateY(100%)}}
+
+/* ---------- sections ---------- */
+section{scroll-margin-top:calc(var(--head-h) + env(safe-area-inset-top))}
+.sect{padding:var(--sect) 0}
+.kicker{display:flex;align-items:center;gap:12px;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--brass)}
+.kicker::before{content:"";width:26px;height:1px;background:currentColor;opacity:.7}
+.h2{font-family:var(--serif);font-size:clamp(28px,4.4vw,50px);line-height:1.16;letter-spacing:-.01em;margin-top:18px;font-weight:400}
+.h2 em{font-style:normal;color:var(--brass)}
+.lead{font-size:clamp(14px,1.35vw,16px);line-height:2.05;color:var(--ink-soft);max-width:56ch}
+.lead + .lead{margin-top:1.1em}
+.sect-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(20px,5vw,64px);align-items:end;margin-bottom:clamp(34px,5vw,62px)}
+.sect-head .lead{max-width:44ch}
+
+/* intro */
+.intro{background:var(--ivory)}
+.intro-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(28px,5.4vw,72px);align-items:start}
+.intro-fig{position:relative;margin-top:clamp(24px,3vw,40px);overflow:hidden}
+.intro-fig img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.intro-fig figcaption{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-mute);margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(30px,4vw,46px);border-top:1px solid var(--line)}
+.stats div{padding:20px 0 4px;border-right:1px solid var(--line);padding-right:14px}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--serif);font-size:clamp(24px,3vw,34px);font-weight:400;line-height:1.1;letter-spacing:-.01em}
+.stats small{display:block;margin-top:6px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-mute);line-height:1.6}
+
+/* houses */
+.houses{background:var(--sand)}
+.houses .kicker{color:#8A6733}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.2vw,28px)}
+.card{display:flex;flex-direction:column;background:var(--paper);border:1px solid rgba(32,36,31,.1);overflow:hidden;transition:transform .45s ease,box-shadow .45s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(32,36,31,.55)}
+.card-fig{position:relative;overflow:hidden;background:var(--sand-deep)}
+.card-fig img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.1s ease}
+.card:hover .card-fig img{transform:scale(1.04)}
+.card-tag{position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:7px 12px;background:rgba(247,242,233,.92);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink)}
+.card-body{padding:clamp(20px,2.4vw,28px);display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{font-family:var(--serif);font-size:clamp(21px,1.9vw,25px);font-weight:400;line-height:1.2}
+.card-tagline{font-family:var(--serif);font-style:italic;font-size:14px;color:#8A6733}
+.card-desc{font-size:13.5px;line-height:1.95;color:var(--ink-soft)}
+.card-spec{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.04em;color:var(--ink);line-height:1.8}
+.card-note{font-size:11px;letter-spacing:.04em;color:var(--brass)}
+.card-link{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:15px clamp(20px,2.4vw,28px);border-top:1px solid var(--line);font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--ink);transition:background .3s,color .3s}
+.card-link:hover{background:var(--pine);color:var(--ivory)}
+.card-link .arw{transition:transform .3s}
+.card-link:hover .arw{transform:translateX(4px)}
+
+/* amenities */
+.amen{background:var(--ivory)}
+.amen-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.8vw,34px) clamp(18px,2.6vw,34px)}
+.amen-item{border-top:1px solid var(--line);padding-top:14px}
+.amen-item b{display:block;font-family:var(--serif);font-weight:400;font-size:15.5px;line-height:1.45;letter-spacing:.01em}
+.amen-item span{display:block;margin-top:6px;font-size:12px;line-height:1.85;color:var(--ink-mute)}
+
+/* experience */
+.exp{background:var(--pine);color:var(--ivory);position:relative;overflow:hidden}
+.exp .kicker{color:var(--sand-deep)}
+.exp .h2{color:var(--ivory)}
+.exp .lead{color:rgba(247,242,233,.72)}
+.exp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.4vw,46px) clamp(22px,3.4vw,44px)}
+.exp-item{border-top:1px solid var(--line-light);padding-top:18px}
+.exp-item .num{font-family:var(--serif);font-size:11px;letter-spacing:.18em;color:var(--sand-deep)}
+.exp-item h3{font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);font-weight:400;margin:10px 0 10px;line-height:1.35}
+.exp-item p{font-size:13px;line-height:1.95;color:rgba(247,242,233,.68)}
+.exp-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);margin-top:clamp(40px,6vw,72px)}
+.exp-strip figure{overflow:hidden}
+.exp-strip img{width:100%;height:100%;min-height:180px;object-fit:cover;aspect-ratio:16/9}
+
+/* film */
+.vid{background:var(--paper)}
+.vid-fig{position:relative;margin:0;overflow:hidden;background:#0F1512;border:1px solid rgba(32,36,31,.1)}
+.vid-fig video{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#0F1512}
+.vid-cap{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-mute);margin-top:12px}
+.vid-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);margin-top:clamp(10px,1.6vw,18px)}
+.vid-grid .vid-fig video{aspect-ratio:16/9}
+.vid-fig .vid-cap{color:rgba(247,242,233,.66);margin:0;padding:13px 16px 15px;background:#0F1512}
+
+/* gallery */
+.gal{background:var(--ivory)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,17vw,230px);gap:clamp(8px,1.3vw,14px);grid-auto-flow:dense}
+.gal-item{display:block;width:100%;height:100%;position:relative;overflow:hidden;background:var(--sand);padding:0;border:0;text-align:left}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease,filter .6s}
+.gal-item:hover img{transform:scale(1.05)}
+.gal-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(20,26,23,.28));opacity:0;transition:opacity .4s}
+.gal-item:hover::after{opacity:1}
+.g-big{grid-column:span 2;grid-row:span 2}
+.g-wide{grid-column:span 2}
+.g-tall{grid-row:span 2}
+
+/* location */
+.loc{background:var(--paper)}
+.loc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(30px,5vw,70px);align-items:center}
+.loc-fig{position:relative;overflow:hidden}
+.loc-fig img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.loc-fig figcaption{position:absolute;left:18px;bottom:16px;color:#fff;font-size:10px;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.loc-fig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,26,23,0) 55%,rgba(20,26,23,.45));pointer-events:none}
+.addr{margin-top:26px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.addr .lbl{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);display:block;margin-bottom:8px}
+.addr .val{font-family:var(--serif);font-size:clamp(16px,1.7vw,19px);line-height:1.7}
+.addr .hint{margin-top:8px;font-size:12px;color:var(--ink-mute);line-height:1.8}
+.near{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 22px}
+.near li{font-size:11.5px;letter-spacing:.04em;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.near li::before{content:"";width:4px;height:4px;border:1px solid var(--brass);transform:rotate(45deg)}
+.loc-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+
+/* reserve */
+.book{position:relative;color:var(--ivory);isolation:isolate;text-align:center;padding:clamp(90px,13vw,150px) 0}
+.book-bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.book-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.book::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,30,36,.62),rgba(20,30,36,.5) 40%,rgba(16,24,26,.8))}
+.book .kicker{justify-content:center;color:var(--sand-deep)}
+.book .h2{max-width:20ch;margin-left:auto;margin-right:auto}
+.book-p{max-width:52ch;margin:20px auto 0;font-size:14.5px;line-height:2;color:rgba(247,242,233,.82)}
+.book-btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:34px}
+.book-btns .btn{border:1px solid rgba(255,255,255,.4)}
+.book-btns .btn:first-child{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.book-btns .btn:hover{background:rgba(255,255,255,.14);border-color:#fff;color:#fff}
+.book-btns .btn:first-child:hover{background:#fff;color:var(--ink)}
+.book-phone{margin-top:30px;font-size:12px;letter-spacing:.06em;color:rgba(247,242,233,.78);line-height:2}
+.book-phone a{border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}
+.book-phone a:hover{color:#fff;border-color:#fff}
+.book-note{margin-top:10px;font-size:11px;letter-spacing:.05em;color:rgba(247,242,233,.6);line-height:1.9}
+
+/* footer */
+.foot{background:var(--ivory);border-top:1px solid var(--line);padding:clamp(34px,5vw,52px) 0 calc(clamp(28px,4vw,40px) + env(safe-area-inset-bottom))}
+.foot-in{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:flex-start}
+.foot-brand{display:flex;align-items:center;gap:10px}
+.foot-brand .mark{width:24px;height:24px}
+.foot-logo{width:clamp(96px,10vw,124px);height:auto;flex:0 0 auto}
+.foot-name{font-family:var(--serif);font-size:15px;letter-spacing:.05em}
+.foot-name small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.22em;color:var(--ink-mute);margin-top:3px}
+.foot-meta{font-size:11px;line-height:2;color:var(--ink-mute);text-align:right}
+.foot-meta a:hover{color:var(--ink)}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:90;background:rgba(12,17,15,.95);display:flex;align-items:center;justify-content:center;padding:clamp(14px,4vw,60px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.lb.open{opacity:1;visibility:visible}
+.lb img{max-width:100%;max-height:82svh;object-fit:contain;box-shadow:0 30px 80px -30px #000}
+.lb-cap{position:absolute;left:0;right:0;bottom:calc(18px + env(safe-area-inset-bottom));text-align:center;color:rgba(255,255,255,.72);font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:0 60px}
+.lb-close{position:absolute;top:calc(14px + env(safe-area-inset-top));right:16px;width:44px;height:44px;color:#fff;font-size:22px;line-height:1}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:64px;color:#fff;font-size:26px;opacity:.75}
+.lb-prev{left:8px}.lb-next{right:8px}
+.lb-prev:hover,.lb-next:hover,.lb-close:hover{opacity:1;color:var(--sand-deep)}
+
+/* reveal */
+.rise{opacity:0;transform:translateY(16px);transition:opacity .9s cubic-bezier(.22,.6,.24,1),transform .9s cubic-bezier(.22,.6,.24,1)}
+.rise.in{opacity:1;transform:none}
+
+/* type tweaks per script */
+html[lang="ko"] .hero-title,html[lang="ko"] .h2,html[lang="ko"] .card h3{letter-spacing:0}
+html[lang="ja"] .hero-title,html[lang="ja"] .h2,html[lang="ja"] .card h3{letter-spacing:.02em;line-height:1.25}
+html[lang="ja"] .hero-title{line-height:1.12}
+html[lang^="zh"] .hero-title,html[lang^="zh"] .h2,html[lang^="zh"] .card h3{letter-spacing:.02em;line-height:1.3}
+html[lang^="zh"] .hero-title{line-height:1.15}
+html[lang^="zh"] .hero-sub,html[lang="ja"] .hero-sub{line-height:1.9}
+html[lang="ko"] .card-tagline,html[lang="ja"] .card-tagline,html[lang^="zh"] .card-tagline{font-style:normal;letter-spacing:.02em}
+
+/* ---------- responsive ---------- */
+@media (max-width:1240px) and (min-width:1081px){
+  .brand-en{font-size:14px}
+  .brand-ko{font-size:9px;letter-spacing:.18em}
+  .nav{gap:18px}
+  .lang button{padding:5px 7px;font-size:10px}
+}
+@media (max-width:1080px){
+  :root{--head-h:106px}
+  .nav{display:none}
+  .btn-book{display:none}
+  .burger{display:block}
+  .head-in{row-gap:6px;padding-top:9px;padding-bottom:9px}
+  .head-right{margin-left:auto}
+  .lang{order:3;flex:0 0 100%;justify-content:center;gap:6px;padding:7px 0 1px;margin-top:2px;border:0;border-top:1px solid var(--line);border-radius:0;background:none}
+  .lang button{flex:0 0 auto;padding:6px 12px;font-size:10.5px}
+}
+@media (max-width:980px){
+  .intro-grid{grid-template-columns:1fr}
+  .intro-fig{order:-1;margin-top:0}
+  .sect-head{grid-template-columns:1fr;gap:16px}
+  .cards{grid-template-columns:1fr}
+  .card-fig img{aspect-ratio:16/10}
+  .exp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .amen-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .exp-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .vid-grid{grid-template-columns:1fr}
+  .loc-grid{grid-template-columns:1fr}
+  .loc-fig{order:-1}
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(120px,30vw,190px)}
+  .g-big{grid-column:span 2;grid-row:span 1}
+  .foot-in{flex-direction:column;gap:16px}
+  .foot-meta{text-align:left}
+}
+@media (max-width:640px){
+  .exp-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lang .lf{display:none}
+  .lang .ls{display:inline}
+  .lang button{font-size:11px;letter-spacing:.04em}
+  .hero{min-height:94svh;padding-top:calc(var(--head-h) + 20px)}
+  .hero-media img{object-position:50% 62%}
+  .hero-coord{display:none}
+  .hero-title{font-size:clamp(38px,11vw,52px)}
+  .hero-title .alt{margin-top:14px;letter-spacing:.24em;font-size:10px}
+  .hero-meta .wrap{gap:12px 20px;font-size:9.5px}
+  .badge{font-size:10px;padding:8px 12px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats div:nth-child(2n){border-right:0}
+  .stats div:nth-child(n+3){border-top:1px solid var(--line)}
+  .exp-grid{grid-template-columns:1fr}
+  .scroll-cue{display:none}
+  .lb-prev,.lb-next{width:40px}
+  .hero-cta .btn{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .rise{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="head" id="head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top">
+      <img class="mark" src="images/logo-mark.png" alt="" width="32" height="27" aria-hidden="true">
+      <span class="brand-tx">
+        <span class="brand-en">Wolryeong Sora Stay</span>
+        <span class="brand-ko">월령소라스테이</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Section">
+      <a href="#stay" data-i18n="nav.stay"></a>
+      <a href="#houses" data-i18n="nav.houses"></a>
+      <a href="#exp" data-i18n="nav.exp"></a>
+      <a href="#location" data-i18n="nav.loc"></a>
+    </nav>
+
+    <div class="lang" role="group" aria-label="Language" data-i18n-aria="ui.lang">
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ko" aria-pressed="false"><span class="lf">한국어</span><span class="ls">한</span></button>
+      <button type="button" data-lang="zh-Hant" aria-pressed="false"><span class="lf">繁體中文</span><span class="ls">繁</span></button>
+      <button type="button" data-lang="zh-Hans" aria-pressed="false"><span class="lf">简体中文</span><span class="ls">简</span></button>
+      <button type="button" data-lang="ja" aria-pressed="false"><span class="lf">日本語</span><span class="ls">日</span></button>
+    </div>
+
+    <div class="head-right">
+      <a class="btn btn-book" href="#reserve" data-i18n="nav.book"></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu" data-i18n-aria="ui.menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <nav>
+    <a href="#stay" data-i18n="nav.stay"></a>
+    <a href="#houses" data-i18n="nav.houses"></a>
+    <a href="#exp" data-i18n="nav.exp"></a>
+    <a href="#location" data-i18n="nav.loc"></a>
+    <a href="#reserve" data-i18n="nav.book"></a>
+  </nav>
+  <div class="mnav-foot">
+    <a href="tel:+821094213663">+82 10-9421-3663</a><br>
+    <a href="https://instagram.com/jj_sora_stay" target="_blank" rel="noopener">@jj_sora_stay</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-media">
+      <img src="images/hero-villa.jpg" alt="Wolryeong Sora Stay at dusk" data-i18n-alt="alt.hero" fetchpriority="high">
+      <img class="hero-b" src="images/sea-turbines.jpg" alt="Sunset over the sea and the offshore wind turbines" data-i18n-alt="alt.hero2">
+      <img class="hero-c" src="images/paddle-sunset.jpg" alt="Paddleboarding into the sunset at Wolryeong harbour" data-i18n-alt="alt.paddleSunset">
+    </div>
+    <div class="wrap hero-in">
+      <p class="eyebrow"><span data-i18n="hero.eyebrow"></span></p>
+      <h1 class="hero-title">
+        <span data-i18n="hero.title"></span>
+        <span class="alt" data-i18n="hero.alt"></span>
+      </h1>
+      <p class="hero-sub" data-i18n="hero.sub"></p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="https://www.airbnb.co.kr/rooms/1256457228531655084" target="_blank" rel="noopener" data-i18n="hero.cta1"></a>
+        <a class="btn btn-ghost" href="https://booking.naver.com/booking/3/bizes/1213567" target="_blank" rel="noopener" data-i18n="hero.cta2"></a>
+      </div>
+      <div class="hero-badges">
+        <span class="badge"><span class="star">★</span><span data-i18n="hero.b1"></span></span>
+        <span class="badge"><span class="star">★</span><span data-i18n="hero.b2"></span></span>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <div class="wrap">
+        <span data-i18n="hero.m1"></span>
+        <span data-i18n="hero.m2"></span>
+        <span data-i18n="hero.m3"></span>
+      </div>
+    </div>
+    <div class="hero-coord" aria-hidden="true">33.3771° N &nbsp; 126.2157° E</div>
+  </section>
+
+  <section id="stay" class="sect intro">
+    <div class="wrap">
+      <div class="intro-grid">
+        <div class="rise">
+          <p class="kicker" data-i18n="intro.kicker"></p>
+          <h2 class="h2" data-i18n="intro.title"></h2>
+          <figure class="intro-fig">
+            <img src="images/village.jpg" alt="Wolryeong village seen from above" data-i18n-alt="alt.village" loading="lazy">
+            <figcaption>Wolryeong-ri · 제주 서쪽</figcaption>
+          </figure>
+        </div>
+        <div class="rise">
+          <p class="lead" data-i18n="intro.p1"></p>
+          <p class="lead" data-i18n="intro.p2"></p>
+          <div class="stats">
+            <div><b>3</b><small data-i18n="stat.houses"></small></div>
+            <div><b>109<em style="font-style:normal;font-size:.5em;letter-spacing:.06em">㎡</em></b><small data-i18n="stat.size"></small></div>
+            <div><b>10</b><small data-i18n="stat.guests"></small></div>
+            <div><b>4.98</b><small data-i18n="stat.rating"></small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="houses" class="sect houses">
+    <div class="wrap">
+      <div class="sect-head">
+        <div class="rise">
+          <p class="kicker" data-i18n="houses.kicker"></p>
+          <h2 class="h2" data-i18n="houses.title"></h2>
+        </div>
+        <p class="lead rise" data-i18n="houses.desc"></p>
+      </div>
+
+      <div class="cards">
+        <article class="card rise">
+          <figure class="card-fig">
+            <img src="images/a-dining.jpg" alt="House A dining room" data-i18n-alt="alt.aDining" loading="lazy">
+            <span class="card-tag" data-i18n="hA.tag"></span>
+          </figure>
+          <div class="card-body">
+            <h3 data-i18n="hA.name"></h3>
+            <p class="card-tagline" data-i18n="hA.tagline"></p>
+            <p class="card-desc" data-i18n="hA.desc"></p>
+            <p class="card-spec" data-i18n="hA.spec"></p>
+            <p class="card-note" data-i18n="hA.note"></p>
+          </div>
+          <a class="card-link" href="https://www.airbnb.co.kr/rooms/1210717406639004141" target="_blank" rel="noopener">
+            <span data-i18n="hA.cta"></span><span class="arw" aria-hidden="true">→</span>
+          </a>
+        </article>
+
+        <article class="card rise">
+          <figure class="card-fig">
+            <img src="images/b-tub.jpg" alt="House B outdoor tub" data-i18n-alt="alt.bTub" loading="lazy">
+            <span class="card-tag" data-i18n="hB.tag"></span>
+          </figure>
+          <div class="card-body">
+            <h3 data-i18n="hB.name"></h3>
+            <p class="card-tagline" data-i18n="hB.tagline"></p>
+            <p class="card-desc" data-i18n="hB.desc"></p>
+            <p class="card-spec" data-i18n="hB.spec"></p>
+            <p class="card-note" data-i18n="hB.note"></p>
+          </div>
+          <a class="card-link" href="https://www.airbnb.co.kr/rooms/1210638104826737853" target="_blank" rel="noopener">
+            <span data-i18n="hB.cta"></span><span class="arw" aria-hidden="true">→</span>
+          </a>
+        </article>
+
+        <article class="card rise">
+          <figure class="card-fig">
+            <img src="images/courtyard.jpg" alt="Private courtyard with outdoor tub" data-i18n-alt="alt.courtyard" loading="lazy">
+            <span class="card-tag" data-i18n="hAB.tag"></span>
+          </figure>
+          <div class="card-body">
+            <h3 data-i18n="hAB.name"></h3>
+            <p class="card-tagline" data-i18n="hAB.tagline"></p>
+            <p class="card-desc" data-i18n="hAB.desc"></p>
+            <p class="card-spec" data-i18n="hAB.spec"></p>
+            <p class="card-note" data-i18n="hAB.note"></p>
+          </div>
+          <a class="card-link" href="https://www.airbnb.co.kr/rooms/1256457228531655084" target="_blank" rel="noopener">
+            <span data-i18n="hAB.cta"></span><span class="arw" aria-hidden="true">→</span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="amenities" class="sect amen">
+    <div class="wrap">
+      <div class="sect-head">
+        <div class="rise">
+          <p class="kicker" data-i18n="amen.kicker"></p>
+          <h2 class="h2" data-i18n="amen.title"></h2>
+        </div>
+        <p class="lead rise" data-i18n="amen.lead"></p>
+      </div>
+      <ul class="amen-grid">
+        <li class="amen-item rise"><b data-i18n="a1.t"></b><span data-i18n="a1.d"></span></li>
+        <li class="amen-item rise"><b data-i18n="a2.t"></b><span data-i18n="a2.d"></span></li>
+        <li class="amen-item rise"><b data-i18n="a3.t"></b><span data-i18n="a3.d"></span></li>
+        <li class="amen-item rise"><b data-i18n="a4.t"></b><span data-i18n="a4.d"></span></li>
+        <li class="amen-item rise"><b data-i18n="a5.t"></b><span data-i18n="a5.d"></span></li>
+        <li class="amen-item rise"><b data-i18n="a6.t"></b><span data-i18n="a6.d"></span></li>
+        <li class="amen-item rise"><b data-i18n="a7.t"></b><span data-i18n="a7.d"></span></li>
+        <li class="amen-item rise"><b data-i18n="a8.t"></b><span data-i18n="a8.d"></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="exp" class="sect exp">
+    <div class="wrap">
+      <div class="sect-head">
+        <div class="rise">
+          <p class="kicker" data-i18n="exp.kicker"></p>
+          <h2 class="h2" data-i18n="exp.title"></h2>
+        </div>
+        <p class="lead rise" data-i18n="exp.desc"></p>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-item rise"><span class="num">01</span><h3 data-i18n="e1.t"></h3><p data-i18n="e1.d"></p></div>
+        <div class="exp-item rise"><span class="num">02</span><h3 data-i18n="e2.t"></h3><p data-i18n="e2.d"></p></div>
+        <div class="exp-item rise"><span class="num">03</span><h3 data-i18n="e3.t"></h3><p data-i18n="e3.d"></p></div>
+        <div class="exp-item rise"><span class="num">04</span><h3 data-i18n="e4.t"></h3><p data-i18n="e4.d"></p></div>
+        <div class="exp-item rise"><span class="num">05</span><h3 data-i18n="e5.t"></h3><p data-i18n="e5.d"></p></div>
+        <div class="exp-item rise"><span class="num">06</span><h3 data-i18n="e6.t"></h3><p data-i18n="e6.d"></p></div>
+      </div>
+      <div class="exp-strip rise">
+        <figure><img src="images/paddle-sunset.jpg" alt="Paddleboarding into the sunset at Wolryeong harbour" data-i18n-alt="alt.paddleSunset" loading="lazy"></figure>
+        <figure><img src="images/cactus-flowers.jpg" alt="The Wolryeong cactus colony in bloom" data-i18n-alt="alt.cactusFlowers" loading="lazy"></figure>
+        <figure><img src="images/beach-summer.jpg" alt="A summer day at Wolryeong beach" data-i18n-alt="alt.beachSummer" loading="lazy"></figure>
+        <figure><img src="images/sea-turbines.jpg" alt="The sun setting behind offshore wind turbines" data-i18n-alt="alt.seaTurbines" loading="lazy"></figure>
+        <figure><img src="images/fire-marshmallow.jpg" alt="Marshmallows over the fire pit" data-i18n-alt="alt.fireMarshmallow" loading="lazy"></figure>
+        <figure><img src="images/villa-dusk.jpg" alt="The house and palm trees at dusk" data-i18n-alt="alt.villaDusk" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="sect gal">
+    <div class="wrap">
+      <div class="sect-head">
+        <div class="rise">
+          <p class="kicker" data-i18n="gal.kicker"></p>
+          <h2 class="h2" data-i18n="gal.title"></h2>
+        </div>
+        <p class="lead rise" data-i18n="gal.sub"></p>
+      </div>
+      <div class="gal-grid rise" id="galGrid">
+        <button class="gal-item g-big" type="button"><img src="images/a-living.jpg" alt="House A living room" data-i18n-alt="alt.aLiving" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/a-bedroom.jpg" alt="House A bedroom" data-i18n-alt="alt.aBedroom" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/a-kitchen.jpg" alt="House A kitchen" data-i18n-alt="alt.aKitchen" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/a-view.jpg" alt="House A window seat" data-i18n-alt="alt.aView" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/b-living.jpg" alt="House B living room" data-i18n-alt="alt.bLiving" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/b-bed.jpg" alt="House B bedroom" data-i18n-alt="alt.bBed" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/b-tub.jpg" alt="House B outdoor tub" data-i18n-alt="alt.bTub" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/b-kitchen.jpg" alt="House B kitchenette" data-i18n-alt="alt.bKitchen" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/b-table.jpg" alt="House B table by the sea window" data-i18n-alt="alt.bTable" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/a-bath.jpg" alt="House A bathroom" data-i18n-alt="alt.aBath" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/firepit.jpg" alt="Charcoal fire pit" data-i18n-alt="alt.firepit" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/garden.jpg" alt="Garden at the stay" data-i18n-alt="alt.garden" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/deck-sunset.jpg" alt="Outdoor tub at sunset" data-i18n-alt="alt.deck" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/b-bath-sunset.jpg" alt="Sunset light through the House B bathroom window" data-i18n-alt="alt.bBathSunset" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/b-bath-day.jpg" alt="The freestanding tub in House B's bathroom" data-i18n-alt="alt.bBathDay" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/b-table-sunset.jpg" alt="Rattan chairs at the House B window table" data-i18n-alt="alt.bTableSunset" loading="lazy"></button>
+        <button class="gal-item g-wide" type="button"><img src="images/terrace-read.jpg" alt="An afternoon reading on the terrace" data-i18n-alt="alt.terraceRead" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/lantern.jpg" alt="Lighting the candle lantern in the evening" data-i18n-alt="alt.lantern" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/a-bed-detail.jpg" alt="A House A bedroom seen through the doorway" data-i18n-alt="alt.aBedDetail" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/window-tangerine.jpg" alt="Tangerines and a plant on the window sill" data-i18n-alt="alt.windowTangerine" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/detail-frame.jpg" alt="A vintage framed painting and an old telephone" data-i18n-alt="alt.detailFrame" loading="lazy"></button>
+        <button class="gal-item g-wide" type="button"><img src="images/twin-room.jpg" alt="The twin room with single beds" data-i18n-alt="alt.twinRoom" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/twin-window.jpg" alt="The twin room with the window between the beds" data-i18n-alt="alt.twinWindow" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/a-dinner-steak.jpg" alt="Steak dinner at House A's long timber table" data-i18n-alt="alt.aDinner" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/a-bedroom-new.jpg" alt="House A bedroom with its chandelier" data-i18n-alt="alt.aBedroom2" loading="lazy"></button>
+        <button class="gal-item g-wide" type="button"><img src="images/a-kitchen-new.jpg" alt="House A's green kitchen and island" data-i18n-alt="alt.aKitchen2" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/fire-bbq-spread.jpg" alt="A garden barbecue spread with the village behind" data-i18n-alt="alt.fireBbq" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/b-terrace-night.jpg" alt="A starry night over House B's roof terrace" data-i18n-alt="alt.bTerraceNight" loading="lazy"></button>
+        <button class="gal-item g-wide" type="button"><img src="images/b-tub-day.jpg" alt="House B rooftop tub with the sea beyond" data-i18n-alt="alt.bTubDay" loading="lazy"></button>
+        <button class="gal-item" type="button"><img src="images/b-window-sunset.jpg" alt="Sunset at House B's window, flowers on the sill" data-i18n-alt="alt.bWindowSunset" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/sea-sunset.jpg" alt="The sun going down into the horizon" data-i18n-alt="alt.seaSunset" loading="lazy"></button>
+        <button class="gal-item g-wide" type="button"><img src="images/b-bed-stanbyme.jpg" alt="House B bedroom and the StanbyME screen" data-i18n-alt="alt.bBed2" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/b-read-night.jpg" alt="Reading by the window at night" data-i18n-alt="alt.bRead" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/b-stairs-yellow.jpg" alt="The stairs up to House B, yellow flowers in bloom" data-i18n-alt="alt.bStairs" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/brand-sign.jpg" alt="The SORA STAY sign and a morning coffee" data-i18n-alt="alt.brandSign" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/tangerine-orchard.jpg" alt="In the tangerine orchard at Wolryeong" data-i18n-alt="alt.tangerine" loading="lazy"></button>
+        <button class="gal-item g-tall" type="button"><img src="images/paddle-pink.jpg" alt="Two paddlers under a pink sky" data-i18n-alt="alt.paddlePink" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="film" class="sect vid">
+    <div class="wrap">
+      <div class="sect-head">
+        <div class="rise">
+          <p class="kicker" data-i18n="vid.kicker"></p>
+          <h2 class="h2" data-i18n="vid.title"></h2>
+        </div>
+        <p class="lead rise" data-i18n="vid.p"></p>
+      </div>
+      <figure class="vid-fig rise">
+        <video src="video-tour.mp4" poster="images/video-poster.jpg" controls playsinline muted loop preload="metadata" aria-label="Roof terrace sunset time-lapse"></video>
+        <figcaption class="vid-cap" data-i18n="vid.cap"></figcaption>
+      </figure>
+      <div class="vid-grid rise">
+        <figure class="vid-fig">
+          <video src="film-drone.mp4" poster="images/film-drone-poster.jpg" controls playsinline muted loop preload="none" aria-label="Aerial film of the village and the sea"></video>
+          <figcaption class="vid-cap" data-i18n="vid.cap2"></figcaption>
+        </figure>
+        <figure class="vid-fig">
+          <video src="film-room.mp4" poster="images/film-room-poster.jpg" controls playsinline muted loop preload="none" aria-label="A morning inside House B"></video>
+          <figcaption class="vid-cap" data-i18n="vid.cap3"></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="location" class="sect loc">
+    <div class="wrap">
+      <div class="loc-grid">
+        <div class="rise">
+          <p class="kicker" data-i18n="loc.kicker"></p>
+          <h2 class="h2" data-i18n="loc.title"></h2>
+          <p class="lead" style="margin-top:18px" data-i18n="loc.p"></p>
+          <div class="addr">
+            <span class="lbl" data-i18n="loc.addrLabel"></span>
+            <p class="val">7, Wollyeongan-gil, Hallim-eup,<br>Jeju-si, Jeju-do, 63010</p>
+            <p class="val" style="font-size:15px">제주시 한림읍 월령안길 7</p>
+            <p class="hint" data-i18n="loc.hint"></p>
+          </div>
+          <ul class="near">
+            <li data-i18n="loc.near1"></li>
+            <li data-i18n="loc.near2"></li>
+            <li data-i18n="loc.near3"></li>
+          </ul>
+          <div class="loc-btns">
+            <a class="btn btn-line" href="https://maps.google.com/?q=33.377125,126.215717" target="_blank" rel="noopener" data-i18n="loc.map"></a>
+            <a class="btn btn-line" href="https://booking.naver.com/booking/3/bizes/1213567" target="_blank" rel="noopener" data-i18n="loc.naver"></a>
+          </div>
+        </div>
+        <figure class="loc-fig rise">
+          <img src="images/coast.jpg" alt="Coast near Wolryeong harbour" data-i18n-alt="alt.coast" loading="lazy">
+          <figcaption>Wolryeong · 월령포구</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="reserve" class="book">
+    <div class="book-bg"><img src="images/sunset.jpg" alt="Sunset over the west sea" data-i18n-alt="alt.sunset" loading="lazy"></div>
+    <div class="wrap">
+      <p class="kicker" data-i18n="book.kicker"></p>
+      <h2 class="h2" data-i18n="book.title"></h2>
+      <p class="book-p" data-i18n="book.p"></p>
+      <div class="book-btns">
+        <a class="btn" href="https://www.airbnb.co.kr/rooms/1256457228531655084" target="_blank" rel="noopener" data-i18n="book.airbnb"></a>
+        <a class="btn" href="https://booking.naver.com/booking/3/bizes/1213567" target="_blank" rel="noopener" data-i18n="book.naver"></a>
+        <a class="btn" href="https://wa.me/821094213663" target="_blank" rel="noopener" data-i18n="book.whatsapp"></a>
+        <a class="btn" href="https://instagram.com/jj_sora_stay" target="_blank" rel="noopener" data-i18n="book.instagram"></a>
+      </div>
+      <p class="book-phone">
+        <a href="tel:+821094213663">+82 10-9421-3663</a> · <a href="tel:01094213663">010-9421-3663</a> · <a href="tel:050714313664">0507-1431-3664</a>
+      </p>
+      <p class="book-note" data-i18n="book.checkNote"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img class="foot-logo" src="images/logo-lockup.png" alt="Wolryeong Sora Stay" width="150" height="112">
+      <div>
+        <div class="foot-name">Wolryeong Sora Stay<small>월령소라스테이</small></div>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <div data-i18n="foot.permit"></div>
+      <div data-i18n="foot.rights"></div>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-close" type="button" aria-label="Close" data-i18n-aria="ui.close">×</button>
+  <button class="lb-prev" type="button" aria-label="Previous" data-i18n-aria="ui.prev">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-next" type="button" aria-label="Next" data-i18n-aria="ui.next">›</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<noscript><div class="wrap" style="padding:40px 0">월령소라스테이 · Wolryeong Sora Stay — 제주시 한림읍 월령안길 7 · +82 10-9421-3663 · <a href="https://www.airbnb.co.kr/rooms/1256457228531655084">Airbnb</a></div></noscript>
+
+<script type="application/json" id="i18n-data">{"ko":{"_title":"월령소라스테이 · Wolryeong Sora Stay — 제주 서쪽 바닷가 독채 스테이","_desc":"제주 서쪽 월령리, 선인장 군락지 곁의 프라이빗 독채 스테이. A동·B동·전체 빌라. 에어비앤비 슈퍼호스트 4.98.","nav.stay":"숙소","nav.houses":"객실","nav.exp":"즐길 거리","nav.loc":"오시는 길","nav.book":"예약","hero.eyebrow":"제주 서쪽 해안 · 월령","hero.title":"월령소라스테이","hero.alt":"Wolryeong Sora Stay · Jeju","hero.sub":"선인장 군락지가 있는 조용한 바닷마을, 제주 서쪽의 노을이 마지막으로 머무는 바닷가 독채 스테이입니다.","hero.cta1":"에어비앤비로 예약","hero.cta2":"네이버 예약","hero.b1":"에어비앤비 슈퍼호스트 · 4.98 (후기 43+)","hero.b2":"네이버 4.95 (후기 209+)","hero.m1":"셀프 체크인 15:00","hero.m2":"무료 주차","hero.m3":"야외 욕조 · 포구 물놀이","intro.kicker":"THE STAY","intro.title":"바다와 노을, 그리고 조용한 마당","intro.p1":"제주 서쪽 끝, 월령리는 선인장 군락지와 작은 포구가 있는 바닷마을입니다. 숙소는 마을 골목 끝에 서서 아침에는 바다 빛을, 저녁에는 수평선으로 지는 해를 마당에서 맞이합니다.","intro.p2":"독립된 두 채의 집, A동과 B동은 각각의 출입구와 마당을 가졌습니다. 가족이 함께 모이면서도 각자의 조용한 시간을 지킬 수 있도록, 단체가 와도 서로의 공간을 침범하지 않도록 설계했습니다.","stat.houses":"채의 집","stat.size":"가장 넓은 집","stat.guests":"전체 빌라 최대 인원","stat.rating":"에어비앤비 평점","houses.kicker":"THE HOUSES","houses.title":"세 가지 방식의 머묾","houses.desc":"두 채를 따로, 또는 함께. 인원과 여행의 성격에 맞춰 고르세요.","hA.tag":"A동","hA.name":"House A","hA.tagline":"모임을 위한 집","hA.desc":"침실 4개와 욕실 2개, 넓은 다이닝룸을 가진 A동은 가족과 작은 모임을 위해 지어진 집입니다. 거실에서 이어지는 프라이빗 마당에는 화덕이 있어, 어두워진 뒤 마시멜로를 구워 먹기 좋습니다(사전 문의).","hA.spec":"109㎡ · 침실 4 · 침대 5 · 욕실 2 · 최대 7인","hA.note":"프라이빗 마당 · 불멍 (사전 문의)","hA.cta":"A동 에어비앤비에서 보기","hB.tag":"B동","hB.name":"House B","hB.tagline":"바다를 마주한 스위트","hB.desc":"침실 하나, 욕실 하나, 그리고 데크 위의 깊은 야외 욕조. 창으로 바다를 맞으며 눈을 뜨고, 서쪽 하늘 아래 따뜻한 물에 몸을 담그며 하루를 마무리합니다.","hB.spec":"60㎡ · 침실 1 · 침대 1 · 욕실 1 · 최대 3인","hB.note":"야외 욕조 · 오션뷰","hB.cta":"B동 에어비앤비에서 보기","hAB.tag":"A+B동","hAB.name":"Whole Villa","hAB.tagline":"대가족과 단체를 위한 집","hAB.desc":"A동과 B동을 함께 쓰는 구성입니다. 침실 5개, 침대 7개, 욕실 3개로 최대 10인이 머물 수 있고, 층별 출입구가 분리되어 있어 함께 있어도 서로의 리듬을 지킬 수 있습니다.","hAB.spec":"침실 5 · 침대 7 · 욕실 3 · 최대 10인","hAB.note":"층별 독립 출입구","hAB.cta":"A+B동 에어비앤비에서 보기","exp.kicker":"AROUND","exp.title":"월령에서의 하루","exp.desc":"숙소 문을 나서 반 걸음만 걸어도 제주 서쪽의 가장 조용한 풍경이 이어집니다.","e1.t":"서쪽 바다의 노을","e1.d":"제주에서 해가 지는 쪽. 마당에 앉아 있으면 해가 수평선으로 내려앉는 것을 그대로 볼 수 있습니다.","e2.t":"월령 선인장 군락지","e2.d":"걸어갈 수 있는 바위 해안을 따라 손바닥선인장(백년초) 군락이 이어집니다. 바람과 소금을 견디며 자란 이 마을의 풍경입니다.","e3.t":"월령포구 스노클링","e3.d":"작은 어항의 맑고 얕은 바다. 여름에는 물놀이와 스노클링을 즐기기 좋습니다.","e4.t":"올레 14코스","e4.d":"마을을 지나는 제주 올레길 14코스. 어느 방향으로 걸어도 바다가 함께합니다.","e5.t":"화덕과 야외 욕조","e5.d":"A동 마당의 화덕(사전 문의)과 B동 데크의 야외 욕조. 제주의 밤은 이 두 곳에서 가장 좋습니다.","e6.t":"느린 아침","e6.d":"핸드드립 커피 한 잔, 마을의 작은 카페와 편의점. 아무것도 하지 않는 시간을 위해.","gal.kicker":"GALLERY","gal.title":"집 안과 집 앞","gal.sub":"월령의 낮과 밤.","loc.kicker":"LOCATION","loc.title":"제주 서쪽 끝, 월령리","loc.p":"제주공항에서 서쪽 해안길을 따라 한 시간 남짓, 숙소는 마을 골목 끝에 있습니다. 선인장 군락지와 월령포구, 올레 14코스가 모두 걸어갈 거리입니다.","loc.addrLabel":"주소","loc.hint":"내비게이션에서 '월령소라스테이' 또는 '월령안길 7'을 검색하세요.","loc.near1":"월령 선인장 군락지 · 도보","loc.near2":"월령포구 · 도보","loc.near3":"공용 주차장 · 도보 3분","loc.map":"구글 지도에서 보기","loc.naver":"네이버 예약","book.kicker":"RESERVE","book.title":"제주 서쪽의 조용한 저녁을 예약하세요","book.p":"예약은 에어비앤비와 네이버에서 받습니다. 궁금한 점은 왓츠앱이나 전화로 편하게 문의해 주세요.","book.airbnb":"에어비앤비로 예약","book.naver":"네이버 예약","book.whatsapp":"왓츠앱","book.instagram":"인스타그램","book.checkNote":"셀프 체크인 15:00 · 체크아웃 11:00 · 소형견 동반은 사전 문의","foot.permit":"농어촌민박사업 허가 제1048호","foot.rights":"© 2026 Wolryeong Sora Stay","ui.menu":"메뉴","ui.lang":"언어","ui.close":"닫기","ui.prev":"이전 사진","ui.next":"다음 사진","alt.hero":"해 질 무렵의 월령소라스테이 외관","alt.village":"위에서 내려다본 월령리 마을","alt.aDining":"A동 다이닝룸의 긴 원목 테이블","alt.bTub":"B동 데크의 야외 욕조","alt.courtyard":"야외 욕조가 있는 프라이빗 마당","alt.deck":"노을 질 무렵의 야외 데크","alt.beach":"월령 해변","alt.aLiving":"A동 거실","alt.aBedroom":"A동 침실","alt.aKitchen":"A동 주방","alt.bLiving":"B동 거실","alt.aBath":"A동 욕실","alt.bBed":"B동 침실","alt.garden":"숙소의 정원","alt.coast":"월령포구 주변 해안","alt.sunset":"서쪽 바다로 지는 해","alt.villaDay":"골목에서 본 숙소 외관","alt.aView":"A동 2층 창가 자리","alt.bKitchen":"B동 간이 주방","alt.bTable":"B동 바다가 보이는 테이블","alt.firepit":"마당의 숯불 화덕","amen.kicker":"AMENITIES","amen.title":"머무는 동안","amen.lead":"필요한 것은 대부분 갖추어 두었습니다. 더 필요한 것이 있으면 언제든 말씀해 주세요.","a1.t":"셀프 체크인","a1.d":"15:00 체크인 · 11:00 체크아웃 · 도어락","a2.t":"무료 주차","a2.d":"마당 2대 · 도보 3분 공용 주차장","a3.t":"세탁기·건조기","a3.d":"여행 중에도 빨래를 할 수 있습니다","a4.t":"LG 스탠바이미","a4.d":"원하는 곳으로 옮겨 쓰는 화면","a5.t":"주방과 다이닝","a5.d":"A동 다이닝룸 · B동 핸드드립 세트","a6.t":"화덕과 야외 욕조","a6.d":"A동 화덕(사전 문의) · B동 야외 욕조","a7.t":"소형견 동반","a7.d":"사전 문의 후 함께 오실 수 있습니다","a8.t":"침구와 수건","a8.d":"숙박 인원에 맞춰 넉넉히 준비합니다","alt.hero2":"서쪽 바다 위로 지는 해와 풍력발전기","alt.seaTurbines":"바다 위 풍력발전기 너머로 지는 해","alt.terraceRead":"테라스에서 책을 읽는 오후","alt.bBathSunset":"B동 욕실 창가로 들어오는 노을","alt.bTableSunset":"B동 창가 테이블과 라탄 의자","alt.bBathDay":"B동 욕실의 독립형 욕조","alt.lantern":"촛불 랜턴을 켜는 저녁","alt.aBedDetail":"문 너머로 본 A동 침실","alt.windowTangerine":"창가에 놓인 귤과 화분","alt.detailFrame":"빈티지 액자와 오래된 전화기","alt.twinRoom":"싱글 베드가 놓인 트윈룸","alt.twinWindow":"창을 사이에 둔 트윈룸","vid.kicker":"FILM","vid.title":"월령의 하늘과 바다, 세 편의 영상","vid.p":"드론으로 내려다본 마을과 바다, 노을이 내려앉는 13초, 그리고 B동에서 맞는 아침. 소리를 켜지 않아도 그날의 공기가 느껴집니다.","vid.cap":"월령 루프테라스 · 노을 타임랩스","alt.aDinner":"A동 긴 원목 식탁의 스테이크 디너","alt.aBedroom2":"샹들리에가 있는 A동 침실","alt.aKitchen2":"A동 그린 주방과 아일랜드","alt.fireBbq":"마당 바비큐 상차림과 마을 풍경","alt.fireMarshmallow":"화덕 불에 구워 먹는 마시멜로","alt.bTerraceNight":"별이 쏟아지는 밤, B동 루프탑 테라스","alt.bTubDay":"B동 루프탑 야외 욕조와 바다 전망","alt.bWindowSunset":"노을이 드는 B동 창가와 꽃","alt.bBed2":"B동 침실과 스탠바이미","alt.bRead":"밤, 창가에 앉아 책을 읽는 시간","alt.bStairs":"B동으로 오르는 계단과 노란 꽃","alt.brandSign":"SORA STAY 팻말과 아침 커피","alt.tangerine":"월령 귤밭에서","alt.paddlePink":"분홍빛 하늘 아래 함께하는 패들보드","alt.paddleSunset":"월령포구 노을 위의 패들보드","alt.cactusFlowers":"꽃이 핀 월령 선인장 군락지","alt.beachSummer":"여름날 월령 해변의 물놀이","alt.seaSunset":"수평선으로 지는 해","alt.villaDusk":"해 질 무렵의 숙소 외관과 야자수","vid.cap2":"월령리와 바다 · 드론 항공 촬영","vid.cap3":"B동의 아침 · 데스크에서 루프탑까지"},"en":{"_title":"Wolryeong Sora Stay — a private seaside house on Jeju's west coast","_desc":"A private seaside stay in Wolryeong, west Jeju — cactus colony, harbour and the island's last sunset. House A, House B and the whole villa. Airbnb Superhost 4.98.","nav.stay":"The Stay","nav.houses":"Houses","nav.exp":"Experiences","nav.loc":"Location","nav.book":"Reserve","hero.eyebrow":"West coast, Jeju · Wolryeong","hero.title":"Wolryeong Sora Stay","hero.alt":"월령소라스테이","hero.sub":"A private house by the sea in a quiet village of cactus and black stone — the place where Jeju's sun goes down last.","hero.cta1":"Book on Airbnb","hero.cta2":"Reserve on Naver","hero.b1":"Airbnb Superhost · 4.98 (43+ reviews)","hero.b2":"Naver guests · 4.95 (209+ reviews)","hero.m1":"Self check-in 15:00","hero.m2":"Free parking","hero.m3":"Outdoor tub · harbour swim","intro.kicker":"The stay","intro.title":"The sea, the sunset, and a quiet garden","intro.p1":"At the western edge of Jeju, Wolryeong is a village of cactus colonies, black stone walls and one small harbour. The house stands at the end of a lane — sea light in the morning, the sun sinking into the water in the evening, both seen from the garden.","intro.p2":"Two independent houses, A and B, each with its own entrance and its own garden. Families gather here without giving up a quiet corner, and larger groups stay together without living on top of one another.","stat.houses":"houses","stat.size":"largest house","stat.guests":"guests, whole villa","stat.rating":"Airbnb rating","houses.kicker":"The houses","houses.title":"Three ways to stay","houses.desc":"Take one house, or both. Choose what fits the people and the kind of trip.","hA.tag":"House A","hA.name":"House A","hA.tagline":"The gathering house","hA.desc":"Four bedrooms, two bathrooms and a long dining table under exposed timber beams — built for families and small groups. The private garden opens from the living room, with a fire pit for marshmallows after dark (please ask in advance).","hA.spec":"109 m² · 4 bedrooms · 5 beds · 2 baths · up to 7 guests","hA.note":"Private garden · fire pit (on request)","hA.cta":"View House A on Airbnb","hB.tag":"House B","hB.name":"House B","hB.tagline":"The ocean-view suite","hB.desc":"One bedroom, one bathroom, and a deep outdoor tub on the deck. Wake to the sea through the window, and end the day in warm water under the western sky.","hB.spec":"60 m² · 1 bedroom · 1 bed · 1 bath · up to 3 guests","hB.note":"Outdoor soaking tub · ocean view","hB.cta":"View House B on Airbnb","hAB.tag":"A + B","hAB.name":"Whole Villa","hAB.tagline":"For families & groups","hAB.desc":"Both houses together: five bedrooms, seven beds and three bathrooms for up to ten guests. Separate entrances on each level let a big family or a group of friends stay together and still keep their own rhythm.","hAB.spec":"5 bedrooms · 7 beds · 3 baths · up to 10 guests","hAB.note":"Separate entrance on each level","hAB.cta":"View the whole villa on Airbnb","exp.kicker":"Around","exp.title":"A day in Wolryeong","exp.desc":"Half a step past the gate, the quietest scenery of west Jeju begins.","e1.t":"Sunset over the west sea","e1.d":"Jeju's sun sets on this side of the island. Sit in the garden and watch it go all the way down into the water.","e2.t":"The Wolryeong cactus colony","e2.d":"Prickly pear cacti run along the rock shore within walking distance — grown where wind and salt allow almost nothing else.","e3.t":"Snorkelling at the harbour","e3.d":"A small fishing harbour with clear, shallow water. Good for a swim or a snorkel in summer.","e4.t":"Olle Trail Route 14","e4.d":"The walking trail passes the village. Whichever way you go, the sea keeps you company.","e5.t":"Fire pit & outdoor tub","e5.d":"A charcoal fire pit in House A's garden (on request) and a deep outdoor tub on House B's deck. Jeju nights are best from these two places.","e6.t":"Slow mornings","e6.d":"Hand-drip coffee, the village's small cafés, a convenience store nearby. Time for doing nothing.","gal.kicker":"Gallery","gal.title":"Inside, and just outside","gal.sub":"Wolryeong, day and night.","loc.kicker":"Location","loc.title":"The western edge of Jeju","loc.p":"About an hour west of Jeju Airport along the coastal road, the house sits at the end of a village lane. The cactus colony, Wolryeong harbour and Olle Trail 14 are all a walk away.","loc.addrLabel":"Address","loc.hint":"Search for “Wolryeong Sora Stay” or “7 Wollyeongan-gil” in your navigation app.","loc.near1":"Wolryeong cactus colony · on foot","loc.near2":"Wolryeong harbour · on foot","loc.near3":"Public car park · 3 min walk","loc.map":"Open in Google Maps","loc.naver":"Reserve on Naver","book.kicker":"Reserve","book.title":"Reserve your quiet evening on Jeju's west coast","book.p":"Bookings are taken on Airbnb and Naver. For anything else, message us on WhatsApp or call — we answer quickly.","book.airbnb":"Book on Airbnb","book.naver":"Reserve on Naver","book.whatsapp":"WhatsApp","book.instagram":"Instagram","book.checkNote":"Self check-in from 15:00 · Check-out by 11:00 · Small dogs welcome with advance notice","foot.permit":"Rural homestay licence No. 1048, Hallim-eup, Jeju","foot.rights":"© 2026 Wolryeong Sora Stay","ui.menu":"Menu","ui.lang":"Language","ui.close":"Close","ui.prev":"Previous photo","ui.next":"Next photo","alt.hero":"Wolryeong Sora Stay at dusk","alt.village":"Wolryeong village seen from above","alt.aDining":"House A dining room with a long timber table","alt.bTub":"House B outdoor tub on the deck","alt.courtyard":"Private courtyard with the outdoor tub","alt.deck":"The deck at sunset","alt.beach":"Wolryeong beach","alt.aLiving":"House A living room","alt.aBedroom":"House A bedroom","alt.aKitchen":"House A kitchen","alt.bLiving":"House B living room","alt.aBath":"House A bathroom","alt.bBed":"House B bedroom","alt.garden":"The garden","alt.coast":"The coast around Wolryeong harbour","alt.sunset":"The sun setting over the west sea","alt.villaDay":"The house seen from the lane","alt.aView":"House A window seat","alt.bKitchen":"House B kitchenette","alt.bTable":"House B table with a sea view","alt.firepit":"Charcoal fire pit in the garden","amen.kicker":"Amenities","amen.title":"While you are here","amen.lead":"Most of what you need is already here. If something is missing, just ask.","a1.t":"Self check-in","a1.d":"Check-in 15:00 · check-out 11:00 · door lock","a2.t":"Free parking","a2.d":"2 cars in the yard · public car park 3 min walk","a3.t":"Washer & dryer","a3.d":"Do your laundry while you travel","a4.t":"LG StanbyME","a4.d":"A screen you can move wherever you sit","a5.t":"Kitchen & dining","a5.d":"Dining room in House A · hand-drip set in House B","a6.t":"Fire pit & outdoor tub","a6.d":"Fire pit in House A (on request) · outdoor tub in House B","a7.t":"Small dogs","a7.d":"Welcome after a quick word in advance","a8.t":"Linen & towels","a8.d":"Prepared generously for the number of guests","alt.hero2":"Sunset over the sea and the offshore wind turbines","alt.seaTurbines":"The sun setting behind offshore wind turbines","alt.terraceRead":"An afternoon reading on the terrace","alt.bBathSunset":"Sunset light through the House B bathroom window","alt.bTableSunset":"Rattan chairs at the House B window table","alt.bBathDay":"The freestanding tub in House B's bathroom","alt.lantern":"Lighting the candle lantern in the evening","alt.aBedDetail":"A House A bedroom seen through the doorway","alt.windowTangerine":"Tangerines and a plant on the window sill","alt.detailFrame":"A vintage framed painting and an old telephone","alt.twinRoom":"The twin room with single beds","alt.twinWindow":"The twin room with the window between the beds","vid.kicker":"Film","vid.title":"Three films of Wolryeong's sky and sea","vid.p":"The village and the sea from the air, thirteen seconds of sunset, and a morning inside House B. No sound needed — the air of those days comes through.","vid.cap":"Roof terrace, Wolryeong · sunset time-lapse","alt.aDinner":"Steak dinner at House A's long timber table","alt.aBedroom2":"House A bedroom with its chandelier","alt.aKitchen2":"House A's green kitchen and island","alt.fireBbq":"A garden barbecue spread with the village behind","alt.fireMarshmallow":"Marshmallows over the fire pit","alt.bTerraceNight":"A starry night over House B's roof terrace","alt.bTubDay":"House B rooftop tub with the sea beyond","alt.bWindowSunset":"Sunset at House B's window, flowers on the sill","alt.bBed2":"House B bedroom and the StanbyME screen","alt.bRead":"Reading by the window at night","alt.bStairs":"The stairs up to House B, yellow flowers in bloom","alt.brandSign":"The SORA STAY sign and a morning coffee","alt.tangerine":"In the tangerine orchard at Wolryeong","alt.paddlePink":"Two paddlers under a pink sky","alt.paddleSunset":"Paddleboarding into the sunset at Wolryeong harbour","alt.cactusFlowers":"The Wolryeong cactus colony in bloom","alt.beachSummer":"A summer day at Wolryeong beach","alt.seaSunset":"The sun going down into the horizon","alt.villaDusk":"The house and palm trees at dusk","vid.cap2":"Wolryeong and the sea, from the air","vid.cap3":"A morning in House B — from the desk to the rooftop"},"zh-Hant":{"_title":"Wolryeong Sora Stay · 濟州西岸的私人海邊度假屋","_desc":"濟州西岸的私人海邊度假屋，仙人掌群落與小漁港之間。A 棟、B 棟與全棟，Airbnb 超讚房東 4.98。","nav.stay":"住宿","nav.houses":"房型","nav.exp":"體驗","nav.loc":"位置","nav.book":"預訂","hero.eyebrow":"濟州西岸 · Wolryeong","hero.title":"Wolryeong Sora Stay","hero.alt":"월령소라스테이","hero.sub":"濟州西岸的靜謐海邊小村，仙人掌群落與石牆之間的一棟私人度假屋——島上最晚送走夕陽的地方。","hero.cta1":"Airbnb 預訂","hero.cta2":"Naver 預訂","hero.b1":"Airbnb 超讚房東 · 4.98（43+ 則評價）","hero.b2":"Naver 訪客評分 · 4.95（209+ 則評價）","hero.m1":"自助入住 15:00","hero.m2":"免費停車","hero.m3":"戶外浴池 · 漁港戲水","intro.kicker":"THE STAY","intro.title":"海、夕陽，與一座安靜的庭院","intro.p1":"在濟州最西端的 Wolryeong，是一個有仙人掌群落、石牆與小漁港的海邊村落。房子就站在巷子盡頭：清晨迎進海光，傍晚在庭院裡看著太陽沉入海平線。","intro.p2":"兩棟各自獨立的房子，A 棟與 B 棟，各有自己的入口與庭院。家人可以聚在一起，同時保有各自的安靜角落；即使是多人同行，也不必擠在同一個屋簷下。","stat.houses":"棟房子","stat.size":"最大房型","stat.guests":"全棟最多入住","stat.rating":"Airbnb 評分","houses.kicker":"THE HOUSES","houses.title":"三種住宿方式","houses.desc":"兩棟可分開，也可一起。依人數與旅程的性質選擇。","hA.tag":"A 棟","hA.name":"House A","hA.tagline":"適合相聚的房子","hA.desc":"四間臥室、兩間浴室，以及原木橫梁下的一張長餐桌，為家庭與小型聚會而建。客廳延伸出的私人庭院裡有火爐，入夜後可以烤棉花糖（請提前告知）。","hA.spec":"109㎡ · 4 間臥室 · 5 張床 · 2 間浴室 · 最多 7 人","hA.note":"私人庭院 · 火爐（需預約）","hA.cta":"在 Airbnb 查看 A 棟","hB.tag":"B 棟","hB.name":"House B","hB.tagline":"面向大海的套房","hB.desc":"一間臥室、一間浴室，以及露臺上深邃的戶外浴池。睜開眼是窗外的海，一天結束時，在西部天空下泡進溫熱的水裡。","hB.spec":"60㎡ · 1 間臥室 · 1 張床 · 1 間浴室 · 最多 3 人","hB.note":"戶外浴池 · 海景","hB.cta":"在 Airbnb 查看 B 棟","hAB.tag":"A + B","hAB.name":"Whole Villa","hAB.tagline":"適合家族與團體","hAB.desc":"A、B 兩棟一起使用：五間臥室、七張床、三間浴室，最多可住十人。每個樓層各有獨立入口，讓大家族或一群朋友同住，也能各自保有生活的節奏。","hAB.spec":"5 間臥室 · 7 張床 · 3 間浴室 · 最多 10 人","hAB.note":"各樓層獨立入口","hAB.cta":"在 Airbnb 查看全棟","exp.kicker":"AROUND","exp.title":"在 Wolryeong 的一天","exp.desc":"走出院門半步，濟州西岸最安靜的風景就開始了。","e1.t":"西海的夕陽","e1.d":"濟州的太陽從這一側落下。坐在庭院裡，就能看著它一路沉進海裡。","e2.t":"仙人掌群落","e2.d":"步行可及的岩岸上，仙人掌在風與鹽分之間生長，沿著海岸一路延伸——這是這座村莊的風景。","e3.t":"Wolryeong 漁港浮潛","e3.d":"一座小小的漁港，海水清澈而淺。夏天適合游泳與浮潛。","e4.t":"偶來小路第 14 號路線","e4.d":"步道穿過村子。無論往哪個方向走，海都陪在身邊。","e5.t":"火爐與戶外浴池","e5.d":"A 棟庭院裡的炭火爐（需預約）與 B 棟露臺上的戶外浴池。濟州的夜晚，在這兩個地方最好。","e6.t":"緩慢的早晨","e6.d":"手沖咖啡、村裡的小咖啡館與便利商店。留給什麼都不做的時間。","gal.kicker":"GALLERY","gal.title":"屋內，與屋前","gal.sub":"Wolryeong 的白天與夜晚。","loc.kicker":"LOCATION","loc.title":"濟州最西端，Wolryeong","loc.p":"從濟州機場沿西海岸道路往西約一小時，房子就在村子巷子的盡頭。仙人掌群落、Wolryeong 漁港與偶來小路 14 號路線，都在步行範圍內。","loc.addrLabel":"地址","loc.hint":"在導航中搜尋「Wolryeong Sora Stay」或「7 Wollyeongan-gil」。","loc.near1":"仙人掌群落 · 步行","loc.near2":"Wolryeong 漁港 · 步行","loc.near3":"公共停車場 · 步行 3 分鐘","loc.map":"在 Google 地圖開啟","loc.naver":"Naver 預訂","book.kicker":"RESERVE","book.title":"預訂濟州西岸的安靜夜晚","book.p":"可透過 Airbnb 與 Naver 預訂。其他問題，歡迎用 WhatsApp 或電話與我們聯絡，我們會盡快回覆。","book.airbnb":"Airbnb 預訂","book.naver":"Naver 預訂","book.whatsapp":"WhatsApp","book.instagram":"Instagram","book.checkNote":"自助入住 15:00 · 退房 11:00 · 小型犬需事先告知","foot.permit":"農漁村民宿許可 翰林邑 第1048號","foot.rights":"© 2026 Wolryeong Sora Stay","ui.menu":"選單","ui.lang":"語言","ui.close":"關閉","ui.prev":"上一張","ui.next":"下一張","alt.hero":"暮色中的 Wolryeong Sora Stay","alt.village":"俯瞰 Wolryeong 村","alt.aDining":"A 棟餐廳的長木桌","alt.bTub":"B 棟露臺的戶外浴池","alt.courtyard":"設有戶外浴池的私人庭院","alt.deck":"夕陽下的露臺","alt.beach":"Wolryeong 海灘","alt.aLiving":"A 棟客廳","alt.aBedroom":"A 棟臥室","alt.aKitchen":"A 棟廚房","alt.bLiving":"B 棟客廳","alt.aBath":"A 棟浴室","alt.bBed":"B 棟臥室","alt.garden":"庭園","alt.coast":"Wolryeong 漁港一帶的海岸","alt.sunset":"西海上的夕陽","alt.villaDay":"從巷子看見的屋舍","alt.aView":"A 棟窗邊座位","alt.bKitchen":"B 棟簡易廚房","alt.bTable":"B 棟面海的桌子","alt.firepit":"庭園裡的炭火爐","amen.kicker":"AMENITIES","amen.title":"住宿期間","amen.lead":"需要的東西大部分都準備好了。若有缺少，隨時告訴我們。","a1.t":"自助入住","a1.d":"入住 15:00 · 退房 11:00 · 電子門鎖","a2.t":"免費停車","a2.d":"庭院 2 台 · 步行 3 分鐘公共停車場","a3.t":"洗衣機與烘衣機","a3.d":"旅途中也能洗衣","a4.t":"LG StanbyME","a4.d":"可以移動到任何角落的螢幕","a5.t":"廚房與餐廳","a5.d":"A 棟餐廳 · B 棟手沖咖啡組","a6.t":"火爐與戶外浴池","a6.d":"A 棟火爐（需預約）· B 棟戶外浴池","a7.t":"小型犬","a7.d":"事先告知後可一同入住","a8.t":"寢具與毛巾","a8.d":"依入住人數充足準備","alt.hero2":"西海上沉落的夕陽與離岸風機","alt.seaTurbines":"夕陽落在離岸風機之後","alt.terraceRead":"在露臺上閱讀的午後","alt.bBathSunset":"夕陽照進 B 棟浴室的窗","alt.bTableSunset":"B 棟窗邊的圓桌與藤椅","alt.bBathDay":"B 棟浴室的獨立浴缸","alt.lantern":"傍晚點起蠟燭燈籠","alt.aBedDetail":"從門邊望進 A 棟臥室","alt.windowTangerine":"窗台上的橘子與盆栽","alt.detailFrame":"復古畫框與老電話","alt.twinRoom":"擺放單人床的雙床房","alt.twinWindow":"兩床之間有窗的雙床房","vid.kicker":"FILM","vid.title":"Wolryeong 的天空與海，三段影像","vid.p":"從空中俯瞰的村落與海、夕陽落下的十三秒，以及 B 棟的早晨。不必開聲音，也能感覺到那天的空氣。","vid.cap":"Wolryeong 頂樓露臺 · 夕陽縮時","alt.aDinner":"A 棟長木桌上的牛排晚餐","alt.aBedroom2":"有吊燈的 A 棟臥室","alt.aKitchen2":"A 棟的綠色廚房與中島","alt.fireBbq":"庭院燒烤擺盤與村落風景","alt.fireMarshmallow":"在火爐上烤棉花糖","alt.bTerraceNight":"繁星灑落的夜晚，B 棟頂樓露台","alt.bTubDay":"B 棟頂樓戶外浴池與海景","alt.bWindowSunset":"夕陽照進 B 棟窗邊與窗台上的花","alt.bBed2":"B 棟臥室與 StanbyME 螢幕","alt.bRead":"夜晚，坐在窗邊讀書的時間","alt.bStairs":"通往 B 棟的階梯與盛開的黃花","alt.brandSign":"SORA STAY 木牌與早晨的咖啡","alt.tangerine":"在月齡的橘子園裡","alt.paddlePink":"粉紅天空下一起划槳板的兩個人","alt.paddleSunset":"在 Wolryeong 漁港的夕陽上划槳板","alt.cactusFlowers":"開花的仙人掌群落","alt.beachSummer":"夏日海邊戲水","alt.seaSunset":"沉入海平線的夕陽","alt.villaDusk":"暮色中的屋舍與棕櫚樹","vid.cap2":"Wolryeong 與海 · 空拍","vid.cap3":"B 棟的早晨 · 從書桌到頂樓"},"zh-Hans":{"_title":"Wolryeong Sora Stay · 济州西岸的私人海边度假屋","_desc":"济州西岸的私人海边度假屋，仙人掌群落与小渔港之间。A 栋、B 栋与全栋，Airbnb 超赞房东 4.98。","nav.stay":"住宿","nav.houses":"房型","nav.exp":"体验","nav.loc":"位置","nav.book":"预订","hero.eyebrow":"济州西岸 · Wolryeong","hero.title":"Wolryeong Sora Stay","hero.alt":"월령소라스테이","hero.sub":"济州西岸的宁静海边小村，仙人掌群落与石墙之间的一栋私人度假屋——岛上最晚送走夕阳的地方。","hero.cta1":"Airbnb 预订","hero.cta2":"Naver 预订","hero.b1":"Airbnb 超赞房东 · 4.98（43+ 条评价）","hero.b2":"Naver 住客评分 · 4.95（209+ 条评价）","hero.m1":"自助入住 15:00","hero.m2":"免费停车","hero.m3":"户外浴池 · 渔港戏水","intro.kicker":"THE STAY","intro.title":"海、夕阳，与一座安静的庭院","intro.p1":"在济州最西端的 Wolryeong，是一个有仙人掌群落、石墙与小渔港的海边村落。房子就站在巷子尽头：清晨迎进海光，傍晚在庭院里看着太阳沉入海平线。","intro.p2":"两栋各自独立的房子，A 栋与 B 栋，各有自己的入口与庭院。家人可以聚在一起，同时保有各自的安静角落；即使是多人同行，也不必挤在同一个屋檐下。","stat.houses":"栋房子","stat.size":"最大房型","stat.guests":"全栋最多入住","stat.rating":"Airbnb 评分","houses.kicker":"THE HOUSES","houses.title":"三种住宿方式","houses.desc":"两栋可分开，也可一起。按人数与旅程的性质选择。","hA.tag":"A 栋","hA.name":"House A","hA.tagline":"适合相聚的房子","hA.desc":"四间卧室、两间浴室，以及原木横梁下的一张长餐桌，为家庭与小型聚会而建。客厅延伸出的私人庭院里有火炉，入夜后可以烤棉花糖（请提前告知）。","hA.spec":"109㎡ · 4 间卧室 · 5 张床 · 2 间浴室 · 最多 7 人","hA.note":"私人庭院 · 火炉（需预约）","hA.cta":"在 Airbnb 查看 A 栋","hB.tag":"B 栋","hB.name":"House B","hB.tagline":"面向大海的套房","hB.desc":"一间卧室、一间浴室，以及露台上深邃的户外浴池。睁开眼是窗外的海，一天结束时，在西部天空下泡进温热的水里。","hB.spec":"60㎡ · 1 间卧室 · 1 张床 · 1 间浴室 · 最多 3 人","hB.note":"户外浴池 · 海景","hB.cta":"在 Airbnb 查看 B 栋","hAB.tag":"A + B","hAB.name":"Whole Villa","hAB.tagline":"适合家庭与团体","hAB.desc":"A、B 两栋一起使用：五间卧室、七张床、三间浴室，最多可住十人。每个楼层各有独立入口，让大家庭或一群朋友同住，也能各自保有生活的节奏。","hAB.spec":"5 间卧室 · 7 张床 · 3 间浴室 · 最多 10 人","hAB.note":"各楼层独立入口","hAB.cta":"在 Airbnb 查看全栋","exp.kicker":"AROUND","exp.title":"在 Wolryeong 的一天","exp.desc":"走出院门半步，济州西岸最安静的风景就开始了。","e1.t":"西海的夕阳","e1.d":"济州的太阳从这一侧落下。坐在庭院里，就能看着它一路沉进海里。","e2.t":"仙人掌群落","e2.d":"步行可及的岩岸上，仙人掌在风与盐分之间生长，沿着海岸一路延伸——这是这座村庄的风景。","e3.t":"Wolryeong 渔港浮潜","e3.d":"一座小小的渔港，海水清澈而浅。夏天适合游泳与浮潜。","e4.t":"偶来小路第 14 号路线","e4.d":"步道穿过村子。无论往哪个方向走，海都陪在身边。","e5.t":"火炉与户外浴池","e5.d":"A 栋庭院里的炭火炉（需预约）与 B 栋露台上的户外浴池。济州的夜晚，在这两个地方最好。","e6.t":"缓慢的早晨","e6.d":"手冲咖啡、村里的小咖啡馆与便利店。留给什么都不做的时间。","gal.kicker":"GALLERY","gal.title":"屋内，与屋前","gal.sub":"Wolryeong 的白天与夜晚。","loc.kicker":"LOCATION","loc.title":"济州最西端，Wolryeong","loc.p":"从济州机场沿西海岸道路往西约一小时，房子就在村子巷子的尽头。仙人掌群落、Wolryeong 渔港与偶来小路 14 号路线，都在步行范围内。","loc.addrLabel":"地址","loc.hint":"在导航中搜索“Wolryeong Sora Stay”或“7 Wollyeongan-gil”。","loc.near1":"仙人掌群落 · 步行","loc.near2":"Wolryeong 渔港 · 步行","loc.near3":"公共停车场 · 步行 3 分钟","loc.map":"在 Google 地图打开","loc.naver":"Naver 预订","book.kicker":"RESERVE","book.title":"预订济州西岸的安静夜晚","book.p":"可通过 Airbnb 与 Naver 预订。其他问题，欢迎用 WhatsApp 或电话与我们联系，我们会尽快回复。","book.airbnb":"Airbnb 预订","book.naver":"Naver 预订","book.whatsapp":"WhatsApp","book.instagram":"Instagram","book.checkNote":"自助入住 15:00 · 退房 11:00 · 小型犬需事先告知","foot.permit":"农渔村民宿许可 翰林邑 第1048号","foot.rights":"© 2026 Wolryeong Sora Stay","ui.menu":"菜单","ui.lang":"语言","ui.close":"关闭","ui.prev":"上一张","ui.next":"下一张","alt.hero":"暮色中的 Wolryeong Sora Stay","alt.village":"俯瞰 Wolryeong 村","alt.aDining":"A 栋餐厅的长木桌","alt.bTub":"B 栋露台的户外浴池","alt.courtyard":"设有户外浴池的私人庭院","alt.deck":"夕阳下的露台","alt.beach":"Wolryeong 海滩","alt.aLiving":"A 栋客厅","alt.aBedroom":"A 栋卧室","alt.aKitchen":"A 栋厨房","alt.bLiving":"B 栋客厅","alt.aBath":"A 栋浴室","alt.bBed":"B 栋卧室","alt.garden":"庭园","alt.coast":"Wolryeong 渔港一带的海岸","alt.sunset":"西海上的夕阳","alt.villaDay":"从巷子看见的屋舍","alt.aView":"A 栋窗边座位","alt.bKitchen":"B 栋简易厨房","alt.bTable":"B 栋面海的桌子","alt.firepit":"庭园里的炭火炉","amen.kicker":"AMENITIES","amen.title":"住宿期间","amen.lead":"需要的东西大部分都准备好了。若有缺少，随时告诉我们。","a1.t":"自助入住","a1.d":"入住 15:00 · 退房 11:00 · 电子门锁","a2.t":"免费停车","a2.d":"庭院 2 台 · 步行 3 分钟公共停车场","a3.t":"洗衣机与烘干机","a3.d":"旅途中也能洗衣","a4.t":"LG StanbyME","a4.d":"可以移动到任何角落的屏幕","a5.t":"厨房与餐厅","a5.d":"A 栋餐厅 · B 栋手冲咖啡套装","a6.t":"火炉与户外浴池","a6.d":"A 栋火炉（需预约）· B 栋户外浴池","a7.t":"小型犬","a7.d":"事先告知后可一同入住","a8.t":"寝具与毛巾","a8.d":"按入住人数充足准备","alt.hero2":"西海上沉落的夕阳与离岸风机","alt.seaTurbines":"夕阳落在离岸风机之后","alt.terraceRead":"在露台上阅读的午后","alt.bBathSunset":"夕阳照进 B 栋浴室的窗","alt.bTableSunset":"B 栋窗边的圆桌与藤椅","alt.bBathDay":"B 栋浴室的独立浴缸","alt.lantern":"傍晚点起蜡烛灯笼","alt.aBedDetail":"从门边望进 A 栋卧室","alt.windowTangerine":"窗台上的橘子与盆栽","alt.detailFrame":"复古画框与老电话","alt.twinRoom":"摆放单人床的双床房","alt.twinWindow":"两床之间有窗的双床房","vid.kicker":"FILM","vid.title":"Wolryeong 的天空与海，三段影像","vid.p":"从空中俯瞰的村落与海、夕阳落下的十三秒，以及 B 栋的早晨。不必开声音，也能感觉到那天的空气。","vid.cap":"Wolryeong 顶楼露台 · 夕阳延时","alt.aDinner":"A 栋长木桌上的牛排晚餐","alt.aBedroom2":"有吊灯的 A 栋卧室","alt.aKitchen2":"A 栋的绿色厨房与中岛","alt.fireBbq":"庭园烧烤摆盘与村落风景","alt.fireMarshmallow":"在火炉上烤棉花糖","alt.bTerraceNight":"繁星洒落的夜晚，B 栋顶楼露台","alt.bTubDay":"B 栋顶楼户外浴池与海景","alt.bWindowSunset":"夕阳照进 B 栋窗边与窗台上的花","alt.bBed2":"B 栋卧室与 StanbyME 屏幕","alt.bRead":"夜晚，坐在窗边读书的时间","alt.bStairs":"通往 B 栋的阶梯与盛开的黄花","alt.brandSign":"SORA STAY 木牌与早晨的咖啡","alt.tangerine":"在月龄的橘子园里","alt.paddlePink":"粉红天空下一起划桨板的两个人","alt.paddleSunset":"在 Wolryeong 渔港的夕阳上划桨板","alt.cactusFlowers":"开花的仙人掌群落","alt.beachSummer":"夏日海边戏水","alt.seaSunset":"沉入海平线的夕阳","alt.villaDusk":"暮色中的屋舍与棕榈树","vid.cap2":"Wolryeong 与海 · 航拍","vid.cap3":"B 栋的早晨 · 从书桌到顶楼"},"ja":{"_title":"Wolryeong Sora Stay ウォルリョン・ソラステイ｜済州西岸の一棟貸し","_desc":"済州西岸、サボテン群落と小さな港の間にある一棟貸しのプライベートステイ。A棟・B棟・一棟まるごと。Airbnb スーパーホスト 4.98。","nav.stay":"宿","nav.houses":"客室","nav.exp":"過ごし方","nav.loc":"アクセス","nav.book":"予約","hero.eyebrow":"済州・西海岸 ウォルリョン","hero.title":"Wolryeong Sora Stay","hero.alt":"월령소라스테이","hero.sub":"済州島の西端、サボテン群落と黒い石垣の残る静かな海辺の村。島でいちばん最後に夕日が沈む場所にある、一棟貸しのプライベートステイです。","hero.cta1":"Airbnb で予約","hero.cta2":"Naver で予約","hero.b1":"Airbnb スーパーホスト · 4.98（43件以上）","hero.b2":"Naver · 4.95（209件以上）","hero.m1":"セルフチェックイン 15:00","hero.m2":"無料駐車場","hero.m3":"露天風呂・港で水遊び","intro.kicker":"THE STAY","intro.title":"海と夕日、そして静かな庭","intro.p1":"済州の西の果て、ウォルリョンはサボテン群落と小さな港のある海辺の村です。宿は路地の突き当たり——朝は海の光を、夕暮れには水平線に沈む夕日を庭から迎えます。","intro.p2":"独立した二棟の家、A棟とB棟にはそれぞれ専用の入口と庭があります。家族が集まっても、それぞれの静かな時間を保てるように。大人数でも、互いの空間を侵さずに過ごせるように。","stat.houses":"棟の家","stat.size":"最大の家","stat.guests":"一棟での最大人数","stat.rating":"Airbnb 評価","houses.kicker":"THE HOUSES","houses.title":"三つの泊まり方","houses.desc":"二棟を別々に、あるいは一緒に。人数と旅の性格に合わせてお選びください。","hA.tag":"A棟","hA.name":"House A","hA.tagline":"集まるための家","hA.desc":"4つの寝室、2つのバスルーム、そして梁の下の長いダイニングテーブル。家族や小さなグループのための家です。リビングから続くプライベートガーデンにはファイヤーピットがあり、日が暮れてからマシュマロを焼くのにぴったりです（要事前連絡）。","hA.spec":"109㎡ · 寝室4 · ベッド5 · バスルーム2 · 最大7名","hA.note":"プライベートガーデン · ファイヤーピット（要予約）","hA.cta":"Airbnb で A棟を見る","hB.tag":"B棟","hB.name":"House B","hB.tagline":"海を望むスイート","hB.desc":"寝室ひとつ、バスルームひとつ、そしてデッキの上の深い屋外バスタブ。窓越しの海で目を覚まし、西の空の下、温かい湯に身を沈めて一日を終えます。","hB.spec":"60㎡ · 寝室1 · ベッド1 · バスルーム1 · 最大3名","hB.note":"屋外バスタブ · オーシャンビュー","hB.cta":"Airbnb で B棟を見る","hAB.tag":"A + B","hAB.name":"Whole Villa","hAB.tagline":"家族・グループのために","hAB.desc":"A棟とB棟を一棟として使うプラン。寝室5、ベッド7、バスルーム3で最大10名。各階の入口が分かれているので、大家族やグループでも一緒にいながらそれぞれのリズムを保てます。","hAB.spec":"寝室5 · ベッド7 · バスルーム3 · 最大10名","hAB.note":"各階に独立した入口","hAB.cta":"Airbnb で一棟を見る","exp.kicker":"AROUND","exp.title":"ウォルリョンでの一日","exp.desc":"門を半歩出れば、済州西岸のいちばん静かな景色が始まります。","e1.t":"西の海の夕日","e1.d":"済州で太陽が沈むのはこの側。庭にいれば、海に沈むまでをそのまま眺められます。","e2.t":"サボテン群落","e2.d":"歩いて行ける岩場の海岸に、ウチワサボテンの群落が続きます。風と塩に耐えて育つ、この土地の風景です。","e3.t":"港でシュノーケル","e3.d":"小さな漁港の、澄んで浅い海。夏は泳いだり、シュノーケリングをしたり。","e4.t":"オルレ14コース","e4.d":"村を通る済州オルレの遊歩道。どちらへ歩いても海がついてきます。","e5.t":"ファイヤーピットと屋外バスタブ","e5.d":"A棟の庭の炭火ファイヤーピット（要予約）と、B棟デッキの屋外バスタブ。済州の夜は、この二か所がいちばん。","e6.t":"ゆっくりした朝","e6.d":"ハンドドリップのコーヒー、村の小さなカフェ、コンビニ。何もしないための時間。","gal.kicker":"GALLERY","gal.title":"家の中と、家の前","gal.sub":"ウォルリョンの昼と夜。","loc.kicker":"LOCATION","loc.title":"済州の西の果て、ウォルリョン","loc.p":"済州空港から西海岸の道を一時間ほど。宿は村の路地の突き当たりにあります。サボテン群落、ウォルリョン港、オルレ14コースはすべて歩いて行ける距離です。","loc.addrLabel":"住所","loc.hint":"カーナビで「Wolryeong Sora Stay」または「7 Wollyeongan-gil」を検索してください。","loc.near1":"サボテン群落 · 徒歩","loc.near2":"ウォルリョン港 · 徒歩","loc.near3":"公共駐車場 · 徒歩3分","loc.map":"Google マップで開く","loc.naver":"Naver で予約","book.kicker":"RESERVE","book.title":"済州西岸の静かな夜を予約する","book.p":"ご予約は Airbnb と Naver で承っています。ご質問は WhatsApp かお電話でどうぞ。","book.airbnb":"Airbnb で予約","book.naver":"Naver で予約","book.whatsapp":"WhatsApp","book.instagram":"Instagram","book.checkNote":"セルフチェックイン 15:00 · チェックアウト 11:00 · 小型犬は事前にご相談ください","foot.permit":"農漁村民泊許可 翰林邑 第1048号","foot.rights":"© 2026 Wolryeong Sora Stay","ui.menu":"メニュー","ui.lang":"言語","ui.close":"閉じる","ui.prev":"前の写真","ui.next":"次の写真","alt.hero":"夕暮れの Wolryeong Sora Stay","alt.village":"上から見たウォルリョンの村","alt.aDining":"A棟ダイニングの長い木のテーブル","alt.bTub":"B棟デッキの屋外バスタブ","alt.courtyard":"屋外バスタブのあるプライベートガーデン","alt.deck":"夕暮れのデッキ","alt.beach":"ウォルリョンの海辺","alt.aLiving":"A棟リビング","alt.aBedroom":"A棟の寝室","alt.aKitchen":"A棟のキッチン","alt.bLiving":"B棟リビング","alt.aBath":"A棟のバスルーム","alt.bBed":"B棟の寝室","alt.garden":"庭","alt.coast":"ウォルリョン港周辺の海岸","alt.sunset":"西の海に沈む夕日","alt.villaDay":"路地から見た宿","alt.aView":"A棟の窓辺","alt.bKitchen":"B棟のミニキッチン","alt.bTable":"B棟の海を望むテーブル","alt.firepit":"庭の炭火ファイヤーピット","amen.kicker":"AMENITIES","amen.title":"滞在中のこと","amen.lead":"必要なものはほとんど揃えています。足りないものがあれば、いつでもお声がけください。","a1.t":"セルフチェックイン","a1.d":"チェックイン 15:00 · チェックアウト 11:00 · ドアロック","a2.t":"無料駐車場","a2.d":"庭に2台 · 徒歩3分の公共駐車場","a3.t":"洗濯機・乾燥機","a3.d":"旅の途中でも洗濯できます","a4.t":"LG StanbyME","a4.d":"好きな場所へ動かせるスクリーン","a5.t":"キッチンとダイニング","a5.d":"A棟はダイニングルーム · B棟はハンドドリップセット","a6.t":"ファイヤーピットと屋外バスタブ","a6.d":"A棟のファイヤーピット（要予約）· B棟の屋外バスタブ","a7.t":"小型犬","a7.d":"事前にご相談いただければ一緒に泊まれます","a8.t":"リネンとタオル","a8.d":"人数に合わせてゆとりをもってご用意します","alt.hero2":"西の海に沈む夕日と洋上風力発電","alt.seaTurbines":"洋上風力発電の向こうに沈む夕日","alt.terraceRead":"テラスで読書をする午後","alt.bBathSunset":"B棟バスルームの窓に差し込む夕日","alt.bTableSunset":"B棟の窓辺のテーブルとラタンチェア","alt.bBathDay":"B棟バスルームの独立型バスタブ","alt.lantern":"夕暮れにキャンドルランタンを灯す","alt.aBedDetail":"扉越しに見たA棟の寝室","alt.windowTangerine":"窓辺に置いたみかんと鉢植え","alt.detailFrame":"ヴィンテージの額縁と古い電話機","alt.twinRoom":"シングルベッドのツインルーム","alt.twinWindow":"窓を挟んだツインルーム","vid.kicker":"FILM","vid.title":"Wolryeongの空と海、3つの映像","vid.p":"空から見た村と海、夕日が沈む13秒、そしてB棟の朝。音を出さなくても、その日の空気が伝わります。","vid.cap":"ウォルリョン屋上テラス · 夕日のタイムラプス","alt.aDinner":"A棟の長い木のテーブルでステーキディナー","alt.aBedroom2":"シャンデリアのあるA棟のベッドルーム","alt.aKitchen2":"A棟のグリーンのキッチンとアイランド","alt.fireBbq":"庭のバーベキューと村の風景","alt.fireMarshmallow":"焚き火で焼くマシュマロ","alt.bTerraceNight":"星が降る夜、B棟ルーフテラス","alt.bTubDay":"B棟ルーフトップの露天風呂と海の眺め","alt.bWindowSunset":"夕暮れのB棟の窓辺と花","alt.bBed2":"B棟のベッドルームとStanbyME","alt.bRead":"夜、窓辺で読書をする時間","alt.bStairs":"B棟へ上がる階段と黄色い花","alt.brandSign":"SORA STAYの看板と朝のコーヒー","alt.tangerine":"みかん畑にて","alt.paddlePink":"ピンクの空の下、ふたりでパドルボード","alt.paddleSunset":"夕陽の港でパドルボード","alt.cactusFlowers":"花咲く仙人掌の群生地","alt.beachSummer":"夏の日の海水浴","alt.seaSunset":"水平線に沈む夕日","alt.villaDusk":"夕暮れの外観とヤシの木","vid.cap2":"Wolryeongと海 · 空撮","vid.cap3":"B棟の朝 · 机からルーフトップまで"}}</script>
+<script>
+(function(){
+  "use strict";
+  var DATA = {};
+  try { DATA = JSON.parse(document.getElementById('i18n-data').textContent); } catch(e) { DATA = {}; }
+  var LANGS = ['en','ko','zh-Hant','zh-Hans','ja'];
+  var TITLES = { ko:'ko', en:'en', 'zh-Hant':'zh-Hant', 'zh-Hans':'zh-Hans', ja:'ja' };
+
+  function detect(){
+    var q = null;
+    try { q = new URLSearchParams(location.search).get('lang'); } catch(e) {}
+    if (q && DATA[q]) return q;
+    try {
+      var saved = localStorage.getItem('sorastay-lang');
+      if (saved && DATA[saved]) return saved;
+    } catch(e) {}
+    var n = (navigator.language || navigator.userLanguage || 'en').toLowerCase().replace('_','-');
+    if (n.indexOf('ko') === 0) return 'ko';
+    if (n.indexOf('ja') === 0) return 'ja';
+    if (n.indexOf('zh') === 0) {
+      if (n.indexOf('tw') > -1 || n.indexOf('hk') > -1 || n.indexOf('mo') > -1 || n.indexOf('hant') > -1) return 'zh-Hant';
+      return 'zh-Hans';
+    }
+    return 'en';
+  }
+
+  function dict(lang){ return DATA[lang] || DATA.en || {}; }
+
+  var current = 'ko';
+
+  function apply(lang, remember){
+    if (!DATA[lang]) lang = 'en';
+    var d = dict(lang);
+    current = lang;
+    document.documentElement.setAttribute('lang', lang);
+
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < nodes.length; i++) {
+      var k = nodes[i].getAttribute('data-i18n');
+      if (d[k] != null) nodes[i].textContent = d[k];
+    }
+    var alts = document.querySelectorAll('[data-i18n-alt]');
+    for (var j = 0; j < alts.length; j++) {
+      var ak = alts[j].getAttribute('data-i18n-alt');
+      if (d[ak] != null) alts[j].setAttribute('alt', d[ak]);
+    }
+    var arias = document.querySelectorAll('[data-i18n-aria]');
+    for (var m = 0; m < arias.length; m++) {
+      var rk = arias[m].getAttribute('data-i18n-aria');
+      if (d[rk] != null) arias[m].setAttribute('aria-label', d[rk]);
+    }
+    if (d._title) document.title = d._title;
+    var md = document.querySelector('meta[name="description"]');
+    if (md && d._desc) md.setAttribute('content', d._desc);
+    var ogt = document.querySelector('meta[property="og:title"]');
+    if (ogt && d._title) ogt.setAttribute('content', d._title);
+
+    var btns = document.querySelectorAll('.lang button');
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].setAttribute('aria-pressed', btns[b].getAttribute('data-lang') === lang ? 'true' : 'false');
+    }
+    if (lb.classList.contains('open')) renderCaption();
+    if (remember) { try { localStorage.setItem('sorastay-lang', lang); } catch(e) {} }
+  }
+
+  var langWrap = document.querySelector('.lang');
+  if (langWrap) {
+    langWrap.addEventListener('click', function(ev){
+      var t = ev.target.closest ? ev.target.closest('button[data-lang]') : null;
+      if (!t) return;
+      apply(t.getAttribute('data-lang'), true);
+    });
+  }
+
+  /* header state */
+  var head = document.getElementById('head');
+  var onScroll = function(){
+    if (window.scrollY > 40) head.classList.add('solid'); else head.classList.remove('solid');
+  };
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  /* mobile nav */
+  var burger = document.querySelector('.burger');
+  var mnav = document.getElementById('mnav');
+  function setMenu(open){
+    mnav.classList.toggle('open', open);
+    mnav.setAttribute('aria-hidden', open ? 'false' : 'true');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  if (burger && mnav) {
+    burger.addEventListener('click', function(){ setMenu(!mnav.classList.contains('open')); });
+    mnav.addEventListener('click', function(ev){ if (ev.target.closest('a')) setMenu(false); });
+    window.addEventListener('keydown', function(ev){ if (ev.key === 'Escape') setMenu(false); });
+    window.addEventListener('resize', function(){ if (window.innerWidth > 1080) setMenu(false); });
+  }
+
+  /* reveal */
+  var rises = document.querySelectorAll('.rise');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    for (var r = 0; r < rises.length; r++) io.observe(rises[r]);
+  } else {
+    for (var r2 = 0; r2 < rises.length; r2++) rises[r2].classList.add('in');
+  }
+
+  /* lightbox */
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lbImg');
+  var lbCap = document.getElementById('lbCap');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.gal-item img'));
+  var idx = 0;
+
+  function renderCaption(){
+    var img = items[idx];
+    if (img) lbCap.textContent = img.getAttribute('alt') || '';
+  }
+  function show(n){
+    if (!items.length) return;
+    idx = (n + items.length) % items.length;
+    var img = items[idx];
+    lbImg.src = img.getAttribute('src');
+    lbImg.alt = img.getAttribute('alt') || '';
+    renderCaption();
+  }
+  function openLb(n){
+    show(n);
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLb(){
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  items.forEach(function(img, i){
+    var btn = img.closest('.gal-item');
+    if (btn) btn.addEventListener('click', function(){ openLb(i); });
+  });
+  document.querySelector('.lb-close').addEventListener('click', closeLb);
+  document.querySelector('.lb-prev').addEventListener('click', function(){ show(idx - 1); });
+  document.querySelector('.lb-next').addEventListener('click', function(){ show(idx + 1); });
+  lb.addEventListener('click', function(ev){ if (ev.target === lb) closeLb(); });
+  window.addEventListener('keydown', function(ev){
+    if (!lb.classList.contains('open')) return;
+    if (ev.key === 'Escape') closeLb();
+    if (ev.key === 'ArrowRight') show(idx + 1);
+    if (ev.key === 'ArrowLeft') show(idx - 1);
+  });
+
+  /* init */
+  apply(detect(), false);
+})();
+</script>
+</body>
+</html>
